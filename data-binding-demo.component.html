@@ -1,0 +1,28 @@
+<h2>1. Text Interpolation</h2>
+<h1>{{ title }}</h1>
+<h3>{{ description }}</h3>
+<hr>
+
+<h2>2. Property Binding</h2>
+<img src="logo.png" alt="logo" width="150" height="150">
+
+<p>Image dimensions: {{ w }}x{{ h }}</p>
+<hr>
+
+<h2>3. Style Binding</h2>
+<p [style.color]="textColor">This text is blue!</p>
+<hr>
+
+<h2>4. Class Binding</h2>
+<p [class.highlighted]="isHighlighted">This text is highlighted!</p>
+<hr>
+
+<h2>5. Event Binding</h2>
+<button (click)="increment()">Increment</button>
+<button (click)="decrement()">Decrement</button>
+<p>Count: {{ count }}</p>
+<hr>
+
+<h2>6. Two-Way Data Binding</h2>
+<input [(ngModel)]="yourName" placeholder="Enter your name">
+<p>Hello, {{ yourName }}!</p>
